@@ -10,6 +10,5 @@
 ###  Incubating Projects
 * Decoder Ring
 
-### Meeting Minutes
-* 2021/5/5
-* 2021/4/21
+### [Meeting Minutes](https://github.com/act-project/TAC/wiki/minutes)
+
