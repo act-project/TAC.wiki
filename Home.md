@@ -2,9 +2,10 @@
 
 ### Participating Projects
 * FOSSology
-* ORT
+* OSS Review Toolkit (ORT)
+* Quartermaster (QMSTR)
 * ScanCode (Affiliate)
-* SPDX-Tools
+* SPDX Tools
 * Tern
 
 ###  Incubating Projects
